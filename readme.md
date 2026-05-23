@@ -3,7 +3,7 @@
 Chusmea y descarga historias de Instagram sin necesidad de una cuenta. Anonimato y privacidad
 
 > [!NOTE]  
-> Al usar pagina de tercero, se recomienda usar proxies para evitar bloqueos (403). Para conseguir direcciones, recomiendo mi script anterior 0xlibless/FreeProxyScraper
+> Al usar pagina de tercero, se recomienda usar proxies para evitar bloqueos (403). Para conseguir direcciones, recomiendo mi script 0xagvz/FreeProxyScraper
 
 ## Requisitos
 
